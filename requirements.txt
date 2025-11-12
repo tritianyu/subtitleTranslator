@@ -1,0 +1,6 @@
+pydantic
+faster-whisper
+tqdm
+openai
+click
+ffmpeg-python
